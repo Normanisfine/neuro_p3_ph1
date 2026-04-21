@@ -1,0 +1,1 @@
+scp -r /scratch/pl2820/competition ml8347@dtn.torch.hpc.nyu.edu:/scratch/ml8347/neuro_project3/kaggle

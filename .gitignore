@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.ipynb_checkpoints/
+
+# Large data files
+*.npy
+*.npz
+*.dax
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.zarr
+*.parquet
+*.pkl
+*.pickle
+
+# Kaggle competition data
+kaggle/competition/
+
+# Submissions
+submission*.csv
+watershed_*.csv
+
+# Model weights / checkpoints
+cellpose_seg/cellpose_merfish/
+stardist_seg/stardist_model/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Segmentation mask outputs
+FOV_*_mask.*
+
+# Figures / plots
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Experiment tracking
+wandb/
+mlruns/
+lightning_logs/
+tb_logs/
+
+# Slurm / job logs
+logs/
+*.out
+*.err
+*.log
+slurm-*.out
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
